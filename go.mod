@@ -1,6 +1,6 @@
 module github.com/saltyorg/sdhm
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/containerd/errdefs v1.0.0
